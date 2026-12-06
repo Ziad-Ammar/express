@@ -1,0 +1,22 @@
+{
+  "users": {
+    "1": {
+      "id": "1",
+      "name": "Ziad Ammar",
+      "age": 22,
+      "email": "ziad@gmail.com"
+    },
+    "2": {
+      "id": "2",
+      "name": "Ali",
+      "age": 22,
+      "email": "Ali@gmail.com"
+    },
+    "3": {
+      "id": "3",
+      "name": "Omar",
+      "age": 42,
+      "email": "Omar@gmail.com"
+    }
+  }
+}
